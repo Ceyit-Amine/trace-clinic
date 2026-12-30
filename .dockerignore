@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!demo.py
+!server.py
+!test_demo.py
